@@ -1,0 +1,1 @@
+# Singularidad-App-Super-Inteligencia
